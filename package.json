@@ -5,8 +5,8 @@
   "description": "TikTok OAuth + Ads Creation Flow with Real Authentication",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "deploy": "npm run build && gh-pages -d dist"
   },
